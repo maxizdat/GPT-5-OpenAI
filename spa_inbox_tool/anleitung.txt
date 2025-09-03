@@ -1,0 +1,3 @@
+Hier stehen die Benennungsrichtlinien.
+- Dokumente nach folgendem Schema benennen: <Projekt> - <Beschreibung> - <Datum>.
+- Ordnernamen kurz halten und vorhandene Ordner bevorzugen.

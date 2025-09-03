@@ -1,0 +1,4 @@
+F:\04 Bürobibliothek
+└── Projekte
+    ├── 2024
+    └── 2025
