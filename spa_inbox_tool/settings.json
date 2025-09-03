@@ -1,0 +1,7 @@
+{
+  "api_key": "REPLACE_WITH_YOUR_KEY",
+  "prompt_template": "Benennungsvorschrift:\n{guideline}\n\nOrdnerstruktur:\n{tree}\n\nDateiliste:\n{files}\n\nLiefere JSON mit Feldern: old_name, new_path, comment.",
+  "inbox": "F:/04 Bürobibliothek/00 Inbox",
+  "guideline_path": "anleitung.txt",
+  "tree_path": "tree_serverstruktur.txt"
+}
